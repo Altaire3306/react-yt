@@ -7,7 +7,7 @@ const App = () => {
       <h1>Hello, React!</h1>
       <h2>Welcome to your React application.</h2>
     </div>
-    <div>romrom!</div>
+    <div>romrom bhaiooo!</div>
     </>
     
   );
