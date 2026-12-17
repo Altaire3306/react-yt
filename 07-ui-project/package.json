@@ -11,8 +11,10 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "lucide-react": "^1.93.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "remixicon": "^4.9.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {

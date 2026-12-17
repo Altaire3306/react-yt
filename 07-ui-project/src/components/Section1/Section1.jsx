@@ -1,10 +1,10 @@
 import React from 'react'
 import Page1content from './Page1content'
 
-const Section1 = () => {
+const Section1 = (props) => {
   return (
-    <div className='bg-amber-500 h-screen w-full text-white p-4'>
-      <Page1content />
+    <div className='h-screen w-full text-white p-4'>
+      <Page1content users={props.users} />
     </div>
   )
 }
